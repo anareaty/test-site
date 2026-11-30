@@ -8,6 +8,8 @@ configuration:
   theme:
     typography:
       header: "Playfair Display"
+    colors:
+      light: hsl(46.24 26.93% 96.94%)
 plugins:
   # Plugins Quartz doesn't ship are pinned in quartz.lock.json next to this file
   - source: "@quartz-community/graph"
