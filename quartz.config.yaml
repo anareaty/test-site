@@ -6,7 +6,5 @@ configuration:
   baseUrl: anareaty.github.io/test-site
 plugins:
   # Plugins Quartz doesn't ship are pinned in quartz.lock.json next to this file
-  - source: github:quartz-community/obsidian-plugin-leaflet # a Git plugin
-    enabled: false
-  - source: "@quartz-community/obsidian-plugin-excalidraw" # an npm plugin
-    enabled: true
+  - source: "@quartz-community/graph"
+    enabled: false # turn off a default plugin
