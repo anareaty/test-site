@@ -4,6 +4,10 @@ extends: default
 configuration:
   pageTitle: Test site
   baseUrl: anareaty.github.io/test-site
+  locale: ru
+  theme:
+    typography:
+      header: "Playfair Display", serif
 plugins:
   # Plugins Quartz doesn't ship are pinned in quartz.lock.json next to this file
   - source: "@quartz-community/graph"
