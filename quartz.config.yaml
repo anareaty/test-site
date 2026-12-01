@@ -5,12 +5,22 @@ configuration:
   pageTitle: Test site
   baseUrl: anareaty.github.io/test-site
   locale: ru
+  theme:
+    typography:
+      header: "Playfair Display"
+    colors:
+      lightMode:
+        light: hsl(46.24 26.93% 96.94%)
+        lightgray: hsl(46.21 5.79% 76.76%)
+        gray: hsl(46.21 1.96% 17.74%)
+        darkgray: hsl(46.19 3.04% 10.68%)
+        dark: hsl(46.21 1.96% 17.74%)
+        secondary: hsl(358 55% 50%)
+        tertiary: hsl(46.11 7.84% 63.6% / 0.175)
+        highlight: hsl(353.54 89.8% 29.51% / 0.15)
+        textHighlight: rgba(194, 133, 10, 0.2)
 plugins:
   # Plugins Quartz doesn't ship are pinned in quartz.lock.json next to this file
   - source: "@quartz-community/graph"
     enabled: false # turn off a default plugin
-  - source: "@quartz-themes/core"
-    enabled: true
-    options:
-      theme: anareaty/old-canvas
-      mode: light
+  
