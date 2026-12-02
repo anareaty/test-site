@@ -56,3 +56,23 @@ body {
 }
 
 
+
+mark.text-highlight[data-highlight="red"] {
+  background-color: rgba(var(--color-red-rgb), 0.2);
+}
+mark.text-highlight[data-highlight="orange"] {
+  background-color: rgba(var(--color-orange-rgb), 0.2);
+}
+mark.text-highlight[data-highlight="yellow"] {
+  background-color: rgba(var(--color-yellow-rgb), 0.2);
+}
+mark.text-highlight[data-highlight="green"] {
+  background-color: rgba(var(--color-green-rgb), 0.2);
+}
+mark.text-highlight[data-highlight="blue"] {
+  background-color: rgba(var(--color-blue-rgb), 0.2);
+}
+mark.text-highlight[data-highlight="purple"] {
+  background-color: rgba(var(--color-purple-rgb), 0.2);
+}
+
