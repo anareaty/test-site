@@ -7,7 +7,7 @@ configuration:
   locale: ru
   theme:
     typography:
-      header: {name: "Playfair Display", weight: 400}
+      header: "Playfair Display"
     colors:
       lightMode:
         light: hsl(46.23 16.35% 92.84%)
