@@ -23,4 +23,12 @@ plugins:
   # Plugins Quartz doesn't ship are pinned in quartz.lock.json next to this file
   - source: "@quartz-community/graph"
     enabled: false # turn off a default plugin
+  - source: "@quartz-community/content-meta"
+    enabled: true
+    options:
+      showReadingTime: false
+      showComma: false
+    layout:
+      position: beforeBody
+      priority: 20
   
