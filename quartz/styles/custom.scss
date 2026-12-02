@@ -1,1 +1,23 @@
+.page>#quartz-body {
+    grid-template-rows: 1fr auto auto
+}
 
+
+@media (max-width: 800px) {
+  .page>#quartz-body {
+    grid-template-rows: auto 1fr auto auto auto
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1200px) {
+  .page>#quartz-body {
+    grid-template-rows: 1fr auto auto auto
+  }
+}
+
+.page>#quartz-body .center {
+  padding: 0 20px;
+  margin-top: 16px;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px var(--lightgray), 0px 0px 24px var(--lightgray);
+}
