@@ -13,6 +13,10 @@
     margin-top: 5rem;
 }
 
+.sidebar {
+    background-color: transparent !important;
+}
+
 
 @media (max-width: 800px) {
   .page>#quartz-body {
@@ -20,7 +24,7 @@
   }
 
 .page>#quartz-body .center {
-  padding-right: 20px;
+  margin-right: 1rem;
   margin-top: 0;
 }
         
