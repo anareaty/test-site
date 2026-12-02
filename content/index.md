@@ -12,4 +12,9 @@ hkjhkj ==kjhkjhkj== kjhkjhkj
 оо ==🔴рр==
 
 ```base
+views:
+  - type: table
+    name: представление
+    order:
+      - file.name
 ```
