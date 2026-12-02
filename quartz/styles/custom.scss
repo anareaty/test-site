@@ -4,9 +4,13 @@
 
 .page>#quartz-body .center {
   padding: 0 20px;
-  margin-top: 16px;
+  margin-top: 1rem;
   border-radius: 10px;
   box-shadow: 0 0 0 1px var(--lightgray), 0px 0px 24px var(--lightgray);
+}
+
+.page>#quartz-body .page-header {
+    margin-top: 5rem;
 }
 
 
